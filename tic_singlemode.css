@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  text-align: center;
+  background-color: #1e0d46;
+}
+h1 {
+  color: white;
+  font-weight: 700px;
+  font-size: 5rem;
+  text-align: center;
+  text-decoration: underline dashed white;
+}
+
+.container {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* border: 2px solid black; */
+  width: 100%;
+  gap: 2rem;
+}
+
+.game {
+  height: 60vmin;
+  width: 60vmin;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  border: 2px solid #5840a9;
+  box-shadow:
+    0 0 10px whitesmoke,
+    inset 0 0 10px whitesmoke;
+
+  border-radius: 1rem;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.side-bar {
+  height: 60vmin;
+  width: 30vmin;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin-right: 2rem;
+}
+
+.side-box {
+  height: 12vmin;
+  width: 20vmin;
+  border-radius: 1rem;
+  border: none;
+  gap: 2vmin;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+  font-weight: bolder;
+  cursor: pointer;
+  background-color: palevioletred;
+  color: white;
+}
+.box {
+  height: 100%;
+  width: 100%;
+  gap: 0;
+  border: none;
+  font-size: 4rem;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+  color: aqua;
+  /* margin-bottom: 0.5xpx; */
+}
+.box:nth-child(1)::after,
+.box:nth-child(2)::after,
+.box:nth-child(4)::after,
+.box:nth-child(5)::after,
+.box:nth-child(7)::after,
+.box:nth-child(8)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 0.2rem;
+  background: whitesmoke;
+  box-shadow: 0 0 6px whitesmoke;
+}
+
+.box:nth-child(-n + 6) {
+  border-bottom: 0.2rem solid whitesmoke;
+}
+
+.rst-btn {
+  height: 12vmin;
+  width: 20vmin;
+  border-radius: 1rem;
+  border: none;
+  font-size: 1rem;
+  font-weight: bolder;
+  cursor: pointer;
+  background-color: palevioletred;
+  color: white;
+}
+
+#msg {
+  color: white;
+  font-size: 4rem;
+  margin-bottom: 8vmin;
+}
+
+#new-btn {
+  height: 12vmin;
+  width: 20vmin;
+  border-radius: 1rem;
+  border: none;
+  font-size: 1rem;
+  font-weight: bolder;
+  cursor: pointer;
+  background-color: palevioletred;
+  color: white;
+}
+
+.hide {
+  display: none;
+}
+
+.msg-container {
+  text-align: center;
+}
+/* Blur the game when the game ends */
+.container.blur {
+  filter: blur(5px);
+  pointer-events: none;
+}
+
+/* Winner message overlay */
+.msg-container {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  padding: 5px;
+  border: 1px solid #5840a9;
+  border-radius: 3rem;
+  background-color: #1e0d46;
+}
+
+.side-box {
+  transition: all 0.3s ease;
+}
+
+.active {
+  box-shadow: 0 0 15px 5px whitesmoke;
+  border: 2px solid darkorchid;
+  transform: scale(1.05);
+}

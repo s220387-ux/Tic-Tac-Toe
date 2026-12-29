@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="tic_singlemode.css">
+</head>
+
+<body>
+    <main>
+
+        <h1>Tic Tac Toe</h1>
+        <div class="container">
+
+            <div class="side-bar">
+
+                <button class="side-box" id="player-o">BOT<p id="oturn"></p></button>
+                <button class="side-box" id="player-x">X
+                    <p id="xturn"></p>
+                </button>
+
+                <button class="side-box">Hint</button>
+            </div>
+            <div class="game">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+            <button class="rst-btn">RESET</button>
+        </div>
+        <div class="msg-container hide">
+            <p id="msg">Winner</p>
+            <button id="new-btn">NEW GAME</button>
+        </div>
+    </main>
+    <script src="tic_tac_singlemode.js"></script>
+</body>
+
+</html>
